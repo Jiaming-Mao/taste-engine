@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+tmp/
+.DS_Store
+imports/final/.ingested/
+imports/needs-work/.ingested/
+imports/discarded/.ingested/
+profiles/*/gallery/images/
+profiles/*/.history/
+profiles/*/.state.yaml

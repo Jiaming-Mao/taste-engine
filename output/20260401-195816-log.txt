@@ -1,0 +1,18 @@
+timestamp: 20260401-195816
+reference: image-dc0ee699-81ef-47ee-88b9-90df9917eb92.png
+api_base: https://api.laozhang.ai/v1
+vision_model: gpt-5.4
+image_model: gpt-image-1.5
+size: 1024x1024
+use_reference_image: True
+
+reasoning:
+The reference contains a specific botanical subject with identifiable rosehip berries, thin branching structure, a distinct warm green-orange palette, and a composition defined by airy sky negative space. Using the reference image will help preserve the subject identity, material texture, color relationships, and open diagonal composition while translating it into the required long-exposure ethereal motion treatment.
+
+prompt:
+Minimalist ethereal photography of a wild rosehip branch with small orange-red berries and slender green leaves, single subject isolated against a pale blue sky, large negative space, ultra simple background, composition minimal and airy with the branching stems rising diagonally from the lower frame and open sky dominating the upper field, high-key natural lighting, soft diffused late-summer light, slightly overexposed highlights with smooth tonal gradients, color palette: soft desaturated greens, warm golden stems, muted orange-red fruit, pale powder-blue background, long exposure photography, slow shutter speed, captured with subtle upward handheld camera drift combined with natural wind-driven sway and slight bending of the thin branches, motion blur physically generated from movement, leaves and berries stretched into layered translucent streaks and soft ghosted repetitions while the branching structure becomes partially smeared into flowing linear traces, directional motion blur following the natural curve of the stems in a gentle wave-like upward diagonal flow, some edges remain faintly defined, especially along a few berry clusters and stem intersections, others dissolve into motion trails, very soft focus, low contrast, smooth tonal transitions, fine grain, subtle imperfections, layered edges, micro surface variation, clean quiet abstract composition emphasizing movement, light, and botanical material, balanced abstraction, in the style of mid-century color field painting, photorealistic
+
+raw_image_response_keys:
+background, created, data, output_format, quality, size, usage
+
+output_image: /Users/bytedance/Desktop/Form 生图/output/20260401-195816-gpt-image-1.5.png

@@ -1,0 +1,18 @@
+timestamp: 20260401-193942
+reference: bootstrap-generated.png
+api_base: https://api.laozhang.ai/v1
+vision_model: gpt-5.4
+image_model: gpt-image-1.5
+size: 1024x1024
+use_reference_image: True
+
+reasoning:
+The reference defines a very specific minimalist product setup: a white ceramic cup with a rounded profile, glossy porcelain texture, small handle placement, near-monochrome palette, centered low composition, and seamless high-key background. Because identity, proportions, material finish, and composition are important to preserve while adding ethereal motion, the reference image should be included.
+
+prompt:
+Minimalist ethereal photography of a single white ceramic cup with a rounded body and small side handle, isolated on a pale seamless background, large negative space surrounding the subject, ultra simple background, composition minimal and airy with the cup centered low in frame, emphasizing the quiet silhouette and curved handle, high-key natural lighting, soft diffused light, slightly overexposed highlights with smooth tonal gradients across the glossy porcelain surface, color palette: near-monochrome soft whites and very pale gray, subtle cool-neutral balance, long exposure photography, slow shutter speed, captured with subtle handheld camera drift combined with gentle subject movement from a slight rotational turn and controlled lateral slide, motion blur physically generated from movement, the cup’s circular rim and handle stretched into layered translucent streaks and soft ghosted repetitions while the main body becomes partially smeared into smooth flowing curves, directional motion blur following a shallow horizontal arc with slight rotational sweep around the cup’s vertical axis, some edges remain faintly defined, especially along the lower base and one side of the rim, while other edges dissolve into motion trails, very soft focus, low contrast, smooth tonal transitions, fine grain, subtle imperfections, layered edges, micro surface variation in the glazed ceramic, clean, quiet, abstract composition emphasizing movement, light, and material, in the style of mid-century color field painting, photorealistic
+
+raw_image_response_keys:
+background, created, data, output_format, quality, size, usage
+
+output_image: /Users/bytedance/Desktop/Form 生图/output/20260401-193942-gpt-image-1.5.png

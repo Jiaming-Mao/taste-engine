@@ -1,0 +1,18 @@
+timestamp: 20260402-144419
+reference: none (text-only mode)
+api_base: https://api.laozhang.ai/v1
+vision_model: gpt-5.4
+image_model: gpt-image-1.5
+size: 1024x1024
+use_reference_image: False
+
+reasoning:
+Built from the guide’s stable template and included all 4 critical motion modules: camera motion plus subject motion, visible motion transformation, directional blur path, and edge control. Incorporated user constraints: single white orchid, dark background, weak motion, minimalist photography.
+
+prompt:
+Minimalist ethereal photography of a single white orchid, single subject, large negative space, ultra simple dark background, composition minimal and airy, focusing on form and rhythm, high-key natural lighting with soft diffused light falling onto the flower, slightly overexposed highlights with smooth tonal gradients, color palette: white petals against deep muted charcoal-black, subtle cool-warm balance, long exposure photography, slow shutter speed, captured with subtle handheld camera drift combined with faint natural petal sway from gentle airflow, motion blur physically generated from movement, forms transformed into delicate translucent streaks, soft trailing duplication, and lightly layered ghosted petal edges, directional motion blur following the natural curve of the orchid petals with a slight downward drift, some edges remain faintly defined, others dissolve into motion trails, very soft focus, low contrast, smooth tonal transitions, fine grain, subtle imperfections, layered edges, micro surface variation, clean, quiet, abstract composition emphasizing movement, light, and material, weak motion strength with micro-movement and restrained blur, balanced abstraction level, in the style of mid-century color field painting, photorealistic
+
+raw_image_response_keys:
+background, created, data, output_format, quality, size, usage
+
+output_image: /Users/bytedance/Desktop/Form 生图/output_text_only_test/20260402-144419-gpt-image-1.5.png
